@@ -1019,6 +1019,14 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
+      propertyPath: m_Size.x
+      value: 1.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
+      propertyPath: m_Size.y
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -4657137086927492859, guid: 2c771deeb3b3caf4aa07418e900588c6, type: 3}
@@ -5808,6 +5816,14 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
+      propertyPath: m_Size.x
+      value: 1.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
+      propertyPath: m_Size.y
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -4657137086927492859, guid: 2c771deeb3b3caf4aa07418e900588c6, type: 3}
@@ -8206,6 +8222,14 @@ PrefabInstance:
     - target: {fileID: 3694841616608533149, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
       propertyPath: m_Name
       value: Planet
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
+      propertyPath: m_Size.x
+      value: 1.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
+      propertyPath: m_Size.y
+      value: 1.8
       objectReference: {fileID: 0}
     - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
       propertyPath: m_Sprite
@@ -30058,6 +30082,14 @@ PrefabInstance:
     - target: {fileID: 3694841616608533149, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
+      propertyPath: m_Size.x
+      value: 1.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
+      propertyPath: m_Size.y
+      value: 1.8
       objectReference: {fileID: 0}
     - target: {fileID: 4083458326188289771, guid: b6e565e9aa0c1424e9b28bdc371c6785, type: 3}
       propertyPath: m_Sprite
