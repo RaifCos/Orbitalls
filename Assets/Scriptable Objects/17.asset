@@ -12,14 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54c7444719c990b4ab63dbd1fc778763, type: 3}
   m_Name: 17
   m_EditorClassIdentifier: Assembly-CSharp::Planet
+  isHome: 0
   sprites:
   - {fileID: -4657137086927492859, guid: 2c771deeb3b3caf4aa07418e900588c6, type: 3}
   - {fileID: 9213914455020511983, guid: 2c771deeb3b3caf4aa07418e900588c6, type: 3}
   - {fileID: 6839046701284067787, guid: 2c771deeb3b3caf4aa07418e900588c6, type: 3}
   - {fileID: -5449914546293270277, guid: 2c771deeb3b3caf4aa07418e900588c6, type: 3}
-  animationSpeed: 48
+  animationSpeed: 24
+  particlePrefab: {fileID: 6669092762761945876, guid: ce518b808bef21248af93f31d1c43bd9, type: 3}
   hasEmissions: 1
   heat: 0
   humidity: 0
   atmosphere: -1
-  particlePrefab: {fileID: 6669092762761945876, guid: ce518b808bef21248af93f31d1c43bd9, type: 3}
+  movesTargets: 0
+  movementForce: 0
+  propagatesHeat: 0

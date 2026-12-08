@@ -14,6 +14,18 @@ TextureImporter:
   - first:
       213: -5449914546293270277
     second: Storm_3
+  - first:
+      213: 6293996627497839161
+    second: Storm_4
+  - first:
+      213: -1749610630507886013
+    second: Storm_5
+  - first:
+      213: 4143135246675658391
+    second: Storm_6
+  - first:
+      213: 6809014744921808184
+    second: Storm_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -213,7 +225,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 2c54c3f4f9cc00b4b8d42c3028cddb6d
+    spriteID: 4951236a97e4f074e983d89db86a89ec
     internalID: 0
     vertices: []
     indices: 
